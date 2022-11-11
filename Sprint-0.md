@@ -6,7 +6,9 @@ We all worked on project planning and attended the lecture.
 - Martins worked on the branching model, and helped decide what frameworks we should use.
 # Wednesday
 - Yigit, Ayden and Nikola finished risk analysis.
-- Martins and Viktoria worked on the backlog. Backlog is almost finished
+- Martins and Viktoria worked on the backlog. Backlog is almost finished.
 # Thursday
-
+- Viktoria was sick and took a day off.
+- everyone else worked on finishing and checking backlog and
 # Friday
+- we decided to meet a little bit earlier so we can have a small retrospective from sprint 0
