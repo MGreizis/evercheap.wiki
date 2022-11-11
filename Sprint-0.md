@@ -13,5 +13,6 @@ We all worked on project planning and attended the lecture.
 - Ayden and Yigit worked on risk analysis.
 - Martins checked and updated user stories.
 - Nicola exported design elements which can be reused for future usage. 
-# Friday
-- Everyone checked and reviewed the backlog
+# Friday (morning)
+- Everyone checked and reviewed the backlog.
+- Yigit, ayden and nicola finished the risk analysis.
