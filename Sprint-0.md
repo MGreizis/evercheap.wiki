@@ -7,10 +7,11 @@ We all worked on project planning and attended the lecture.
 # Wednesday
 - Yigit, Ayden and Nikola worked on risk analysis.
 - Martins and Viktoria worked on the backlog. Backlog is almost finished.
+- we decided to have a small retrospective just so we can all be on the same page.
 # Thursday
 - Viktoria was sick and took a day off.
 - Ayden and Yigit worked on risk analysis.
 - Martins checked and updated user stories.
 - Nicola exported design elements which can be reused for future usage. 
 # Friday
-- we decided to meet a little bit earlier so we can have a small retrospective from sprint 0
+- Everyone checked and reviewed the backlog
