@@ -5,6 +5,10 @@
 - Martins worked for 9 hours (project setup)
 # Tuesday 
 - Yigit is sick.
-- Almost everyone worked on the user stories from 10AM till 16:00
+- Almost everyone worked on the user stories from 10AM till 16:00 (5 hours)
 - martins and Ayden attended the lecture in the morning. Martins also attended the lecture in the afternoon.
-Wednesday
+# Wednesday
+
+# Thursday
+
+# Friday
